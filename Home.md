@@ -1,4 +1,4 @@
-## Welcome to the Sudoku Validator wiki!
+## Welcome to the Sudoku Validator Wiki!
 
 Validated!
 
